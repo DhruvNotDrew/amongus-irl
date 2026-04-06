@@ -1,0 +1,14 @@
+{
+    "game_active": false,
+    "tasks_completed": 0,
+    "total_tasks": 15,
+    "emergency_active": false,
+    "meeting_start_time": 0,
+    "sabotage_active": false,
+    "last_kill_time": 0,
+    "last_sabotage_time": 0,
+    "votes": {},
+    "players": {},
+    "last_ejected": null,
+    "winner": null
+}
